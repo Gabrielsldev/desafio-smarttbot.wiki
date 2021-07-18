@@ -1,1 +1,1 @@
-> > > ![](https://smarttbot.com/wp-content/uploads/2018/02/sb-1.png)
+                                                                                ![](https://smarttbot.com/wp-content/uploads/2018/02/sb-1.png)
