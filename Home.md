@@ -81,4 +81,9 @@ Para executá-los, basta executar, no diretório `testes`, o comando `py.test` s
 
 ***
 
-## Dificuldades encontradas e limitações
+## Dificuldades encontradas, limitações e sugestões de melhorias
+
+Algumas dificuldades e limitações merecem destaque:
+
+* A **[API Poloniex](https://docs.poloniex.com/#returnticker) pública** pode sofrer um pouco com instabilidades. Dessa forma, apesar dos melhores esforços para não se perder nem um dos períodos dos candles, pode haver perda por conta da limitação de conexão.
+
