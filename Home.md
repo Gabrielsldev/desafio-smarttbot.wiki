@@ -24,7 +24,11 @@ O programa foi pensado como uma **biblioteca que será utilizada por outras pess
 **NOTA:** Foi solicitado o uso de Docker e Docker-Compose. Essas ferramentas se apresentam como um desafio para mim. Iniciei um [curso](https://www.udemy.com/course/docker-essentials-for-python-developers/) imediatamente a fim de suprir essa lacuna.
 
 ***
+
 ## Instruções de uso
 
 * Clone o repositório para o diretório desejado.
 * Crie um ambiente virtual e instale os pacotes listados no arquivo [requirements.txt](https://github.com/Gabrielsldev/desafio-smarttbot/blob/main/requirements.txt) por meio do comando `pip install -r requirements.txt`.
+* A aplicação foi criada no sistema **Ubuntu 20.04** utilizando **Python 3.8.10**.
+
+## Execução do programa
