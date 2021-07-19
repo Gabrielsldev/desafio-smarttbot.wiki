@@ -56,14 +56,14 @@ Os seguintes dados são solicitados do usuário:
 
 ## Resultados esperados
 
-* O programa consumirá os dados da API em tempo real e salvará os candles no banco de dados informado em tabelas chamadas `one_minute`, `five_minutes` e `ten_minutes`, dependendo do período de candle desejado, conforme modelo abaixo:
+* O programa **consumirá os dados da API em tempo real** e **salvará os candles no banco de dados informado** em tabelas chamadas `one_minute`, `five_minutes` e `ten_minutes`, dependendo do período de candle desejado, conforme modelo abaixo:
 
 | Moeda  |  Periodicidade  |  Datetime  |  Open  |  Low  |  High  |  Close  |
 | ------ | --------------- | ---------- | ------ | ----- | ------ | ------- |
 |  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
 |  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
 
-* Será plotado um gráfico no navegador, em tempo real, com os candles coletados, conforme imagem abaixo:
+* Será **plotado um gráfico** no navegador, em tempo real, com os candles coletados, conforme imagem abaixo:
 ![ChartOneMin](https://github.com/Gabrielsldev/desafio-smarttbot/blob/main/static/Screenshot%20from%202021-07-19%2017-42-45.png)
 
 
@@ -77,3 +77,8 @@ Para executá-los, basta executar, no diretório `testes`, o comando `py.test` s
 
 * `testes_candles.py` testa a chamada da API, o retorno correto dos dados dos candles e se os dados estão prontos para serem plotados no grádico.
 * `testes_onemin.py`, `testes_fivemin.py` e `testes_tenmin.py` testam as chamadas da API, se os dados de cada um dos candles foram coletados corretamente e se o intervalo de coleta corresponde ao período informado. Os arquivos referem-se aos períodos de 1, 5 e 10 minutos respectivamente.
+
+
+***
+
+## Dificuldades encontradas e limitações
