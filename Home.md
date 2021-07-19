@@ -21,4 +21,4 @@ Foram incluídos os seguintes extras:
 
 O programa foi pensado como uma **biblioteca que será utilizada por outras pessoas**. Dessa forma, prezou-se pelas **boas práticas**, **código bem comentado**, além de uma **boa documentação** e **fácil usabilidade**.
 
-  
+**NOTA:** Foi solicitado o uso de Docker e Docker-Compose. Essas ferramentas se apresentam como um desafio para mim. Iniciei um [curso](https://www.udemy.com/course/docker-essentials-for-python-developers/) imediatamente a fim de suprir essa lacuna.
