@@ -76,7 +76,7 @@ Foram criados testes para testar as funções da aplicação. No diretório `tes
 Para executá-los, basta executar, no diretório `testes`, o comando `py.test` seguido do nome do arquivo com o teste desejado.
 
 * `testes_candles.py` testa a chamada da API, o retorno correto dos dados dos candles e se os dados estão prontos para serem plotados no grádico.
-* `testes_onemin.py`, `testes_fivemin.py` e `testes_tenmin.py` testam as chamadas da API, se os dados de cada um dos candles foram coletados corretamente e se o intervalo de coleta corresponde ao período informado. Os arquivos referem-se aos períodos de 1, 5 e 10 minutos respectivamente.
+* `testes_onemin.py`, `testes_fivemin.py` e `testes_tenmin.py` testam as chamadas da API, se os dados de cada um dos candles foram criados corretamente e se o intervalo de coleta corresponde ao período informado. Os arquivos referem-se aos períodos de 1, 5 e 10 minutos respectivamente.
 
 
 ***
