@@ -47,5 +47,6 @@ Os seguintes dados são solicitados do usuário:
 * `Período do Candle em minutos(1, 5 ou 10)`, informação necessária para informar o período de cada candle.
 * `Por quanto tempo você quer coletar as informações (em minutos)`, define por quanto tempo a aplicação irá rodar.
 * `Usuário MySQL (deixe em branco para root)`, usuário MySQL. 
-* `Moeda (deixe em branco para Bitcoin)`, conforme [moedas disponíveis na API](https://docs.poloniex.com/#currency-pair-ids).
-* `Moeda (deixe em branco para Bitcoin)`, conforme [moedas disponíveis na API](https://docs.poloniex.com/#currency-pair-ids).
+* `Senha MySQL`, senha MySQL.
+* `Nome do banco de dados a ser utilizado`, informar o banco de dados criado para salvar as tabelas criadas pela aplicação.
+
