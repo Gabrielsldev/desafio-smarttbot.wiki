@@ -16,8 +16,8 @@ O desafio consiste em criar um sistema de agregação de dados de cotações de 
 
 **Foram incluídos os seguintes extras:**
 
-* Suporte a qualquer moeda disponível na [API](https://docs.poloniex.com/#currency-pair-ids).
-* Gráfico de CandleStick plotado em tempo real, de acordo com a coleta dos dados, utilizando a biblioteca **Plotly**.
+* Suporte a **qualquer moeda** disponível na [API](https://docs.poloniex.com/#currency-pair-ids).
+* **Gráfico de CandleStick** plotado em tempo real, de acordo com a coleta dos dados, utilizando a biblioteca **Plotly**.
 
 O programa foi pensado como uma **biblioteca que será utilizada por outras pessoas**. Dessa forma, prezou-se pelas **boas práticas**, **código bem comentado**, além de uma **boa documentação** e **fácil usabilidade**.
 
