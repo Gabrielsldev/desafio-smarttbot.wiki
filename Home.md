@@ -4,4 +4,18 @@
 
 ### Descrição
 
+O desafio consiste em criar um sistema de agregação de dados de cotações de criptomoedas em tempo real. É necessário construir os candles de 1, 5 e 10 minutos a partir dos dados consumidos via [API Poloniex](https://docs.poloniex.com/#returnticker).
+
+### **Criei meu próprio cliente** a partir das recomendações exigidas:
+
+* Utilização da linguagem **Python**.
+* Utilização do **MySQL** para salvar os dados dos candles.
+* Uso de ferramentas e componentes open-source, como **Pandas**, **Numpy**, **SQLAlchemy**, dentre outros.
+* Testes utilizando a biblioteca **Pytest**.
+* Utilização do GIT para controle de versões.
+
+Foram incluídos os seguintes extras:
+
+* Suporte a qualquer moeda disponível na [API](https://docs.poloniex.com/#currency-pair-ids).
+* Gráfico de CandleStick plotado em tempo real, de acordo com a coleta dos dados, utilizando a biblioteca **Plotly**.
 
