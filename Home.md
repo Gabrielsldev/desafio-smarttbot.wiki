@@ -63,5 +63,16 @@ Os seguintes dados são solicitados do usuário:
 |  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
 |  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
 
+* Será plotado um gráfico no navegador, em tempo real, com os candles coletados, conforme imagem abaixo:
+![ChartOneMin](https://github.com/Gabrielsldev/desafio-smarttbot/blob/main/static/Screenshot%20from%202021-07-19%2017-42-45.png)
 
 
+***
+
+## Testes
+
+Foram criados testes para testar as funções da aplicação. No diretório `testes` é possível encontrar três arquivos de teste. Foi utilizado a biblioteca **Pytest** para a construção dos testes.
+
+Para executá-los, 
+
+* `testes_candles.py` testa 
