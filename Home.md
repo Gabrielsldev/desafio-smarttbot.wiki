@@ -71,7 +71,7 @@ Os seguintes dados são solicitados do usuário:
 
 ## Testes
 
-Foram criados testes para testar as funções da aplicação. No diretório `testes` é possível encontrar quatro arquivos de teste. Decidiu-se dividir os testes em quatro arquivos pois os testes das funções que coletam os candles de 5 e de 10 minutos demoram mais. Foi utilizada a biblioteca **Pytest** para a construção dos testes.
+Foram criados testes para testar as funções da aplicação. No diretório `testes` é possível encontrar quatro arquivos de teste. Decidi dividir os testes em quatro arquivos pois os testes das funções que coletam os candles de 5 e de 10 minutos demoram mais. Foi utilizada a biblioteca **Pytest** para a construção dos testes.
 
 Para executá-los, basta executar, no diretório `testes`, o comando `py.test` seguido do nome do arquivo com o teste desejado.
 
