@@ -25,3 +25,6 @@ O programa foi pensado como uma **biblioteca que será utilizada por outras pess
 
 ***
 ## Instruções de uso
+
+* Clone o repositório para o diretório desejado.
+* Crie um ambiente virtual e instale os pacotes listados no arquivo [requirements.txt](https://github.com/Gabrielsldev/desafio-smarttbot/blob/main/requirements.txt) por meio do comando `pip install -r requirements.txt`.
