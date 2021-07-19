@@ -14,7 +14,7 @@ O desafio consiste em criar um sistema de agregação de dados de cotações de 
 * Testes utilizando a biblioteca **Pytest**.
 * Utilização do **GIT** para controle de versões.
 
-Foram incluídos os seguintes extras:
+**Foram incluídos os seguintes extras:**
 
 * Suporte a qualquer moeda disponível na [API](https://docs.poloniex.com/#currency-pair-ids).
 * Gráfico de CandleStick plotado em tempo real, de acordo com a coleta dos dados, utilizando a biblioteca **Plotly**.
