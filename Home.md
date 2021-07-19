@@ -37,3 +37,5 @@ O programa foi pensado como uma **biblioteca que será utilizada por outras pess
 * A execução da aplicação é bem intuitiva, mas devem ser observadas as informações abaixo.
 
 **Observações importantes:**
+Para fins de entrega deste desafio, a fim de deixar a execução da aplicação mais intuitiva, ao invés de argumentos em linhas de comando, optou-se por solicitar do usuário, via `input()`, a entrada dos dados usados como argumentos das funções.
+Dependendo do uso, se necessário, é possível fazer os devidos ajustes para incluir esses dados como argumentos em linha de comando. 
