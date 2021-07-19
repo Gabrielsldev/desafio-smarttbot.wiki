@@ -32,3 +32,8 @@ O programa foi pensado como uma **biblioteca que será utilizada por outras pess
 * A aplicação foi criada no sistema **Ubuntu 20.04** utilizando **Python 3.8.10**.
 
 ## Execução do programa
+
+* Execute o programa `main.py` através do comando `python main.py`.
+* A execução da aplicação é bem intuitiva, mas devem ser observadas as informações abaixo.
+
+**Observações importantes:**
