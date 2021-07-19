@@ -50,8 +50,18 @@ Os seguintes dados são solicitados do usuário:
 * `Senha MySQL`, senha MySQL.
 * `Nome do banco de dados a ser utilizado`, informar o banco de dados criado para salvar as tabelas criadas pela aplicação.
 
-É informado no terminal sempre que é salvo os dados de cada candle no banco de dados.
+É informado no terminal sempre que é salvo os dados de cada candle no banco de dados. Vale ressaltar que os candles só são salvos após a coleta e o processamento das informações.
 
 ***
 
 ## Resultados esperados
+
+* O programa consumirá os dados da API em tempo real e salvará os candles no banco de dados informado em tabelas chamadas `one_minute`, `five_minutes` e `ten_minutes`, dependendo do período de candle desejado, conforme modelo abaixo:
+
+| Moeda  |  Periodicidade  |  Datetime  |  Open  |  Low  |  High  |  Close  |
+| ------ | --------------- | ---------- | ------ | ----- | ------ | ------- |
+|  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
+|  ---   |      ---        |     ---    |   ---  |  ---  |  ---   |   ---   |
+
+
+
