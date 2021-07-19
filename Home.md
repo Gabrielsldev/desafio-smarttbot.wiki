@@ -12,7 +12,7 @@ O desafio consiste em criar um sistema de agregação de dados de cotações de 
 * Utilização do **MySQL** para salvar os dados dos candles.
 * Uso de ferramentas e componentes open-source, como **Pandas**, **Numpy**, **SQLAlchemy**, dentre outros.
 * Testes utilizando a biblioteca **Pytest**.
-* Utilização do GIT para controle de versões.
+* Utilização do **GIT** para controle de versões.
 
 Foram incluídos os seguintes extras:
 
