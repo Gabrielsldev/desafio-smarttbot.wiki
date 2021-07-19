@@ -86,7 +86,7 @@ Para executá-los, basta executar, no diretório `testes`, o comando `py.test` s
 Algumas dificuldades e limitações merecem destaque:
 
 * A **[API Poloniex](https://docs.poloniex.com/#returnticker) pública** pode sofrer um pouco com instabilidades. Dessa forma, apesar dos melhores esforços para não se perder nem um dos períodos dos candles, pode haver perda por conta da limitação de conexão.
-  * Essa limitação pode ser vista no gráfico abaixo (utilizando uma conexão de internet móvel 3G):
+  * Essa limitação pode ser vista no gráfico abaixo:
 ![ChartOneMinTest](https://github.com/Gabrielsldev/desafio-smarttbot/blob/main/static/Screenshot%20from%202021-07-19%2017-48-28.png)
   * É possível fazer os testes para saber se os períodos estão sendo observados conforme explicado na seção anterior.
   * Para ajudar a contornar esse problema, é desprezado o último segundo de cada período, o que não impede que ocorra totalmente. Tecnicamente e estatisticamente, esse último segundo não é significativo para a criação dos candles.
