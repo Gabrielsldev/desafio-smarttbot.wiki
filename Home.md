@@ -71,8 +71,9 @@ Os seguintes dados são solicitados do usuário:
 
 ## Testes
 
-Foram criados testes para testar as funções da aplicação. No diretório `testes` é possível encontrar três arquivos de teste. Foi utilizado a biblioteca **Pytest** para a construção dos testes.
+Foram criados testes para testar as funções da aplicação. No diretório `testes` é possível encontrar quatro arquivos de teste. Decidiu-se dividir os testes em quatro arquivos pois os testes das funções que coletam os candles de 5 e de 10 minutos demoram mais. Foi utilizada a biblioteca **Pytest** para a construção dos testes.
 
-Para executá-los, 
+Para executá-los, basta executar, no diretório `testes`, o comando `py.test` seguido do nome do arquivo com o teste desejado.
 
-* `testes_candles.py` testa 
+* `testes_candles.py` testa a chamada da API, o retorno correto dos dados dos candles e se os dados estão prontos para serem plotados no grádico.
+* `testes_onemin.py`, `testes_fivemin.py` e `testes_tenmin.py` testam as chamadas da API, se os dados de cada um dos candles foram coletados corretamente e se o intervalo de coleta corresponde ao período informado. Os arquivos referem-se aos períodos de 1, 5 e 10 minutos respectivamente.
